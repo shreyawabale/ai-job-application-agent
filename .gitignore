@@ -1,0 +1,53 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Chroma / local vector databases
+chroma_db/
+chroma_job_db/
+chroma_streamlit_db/
+*.sqlite3
+*.sqlite
+*.db
+
+# Temporary files
+temp_files/
+streamlit_uploads/
+streamlit_temp_*/
+
+# Uploaded documents
+uploaded_*.pdf
+
+# Personal/local documents
+*_Resume.pdf
+*Resume.pdf
+*Job_Description.pdf
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+dist/
+build/
+chroma_streamlit_db_*/
